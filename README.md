@@ -1,2 +1,1 @@
-# indigo-spec
-A nice os.
+Welcome to Indigo Spec's GitHub Repo!
